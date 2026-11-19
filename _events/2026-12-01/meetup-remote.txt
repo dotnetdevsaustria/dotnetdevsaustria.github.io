@@ -1,0 +1,35 @@
+🚀 Join the DotNetDevs.at meetup from wherever you are! Tune in for an evening of .NET insights, live on stream.
+
+📍 Prefer to meet in person? Save your seat here: https://www.meetup.com/dotnet-austria/events/317503729
+
+✨ WHAT'S ON
+
+How much testing does a .NET application need, and where should you spend the effort?
+We'll cover unit and integration tests through practical C# examples, discuss common testing mistakes, and look at tools such as WireMock, Testcontainers, Respawn and others. We'll explain where Microsoft.Testing.Platform fits in the .NET tooling and how to choose testing strategies for your project. We'll also discuss using AI to write and maintain tests, and how to judge whether those tests are useful.
+
+
+🎤 MEET THE SPEAKERS
+
+About Aleksandr Ssorin:
+Tech Lead specializing in distributed systems, database optimization, and designing testable systems.
+
+About Mikhail Rozum:
+Software Developer who enjoys solving tricky problems and tinkering with technology.
+
+🗓️ THE EVENING AT A GLANCE
+
+- 18:00: Stream goes live — join us on Twitch (https://www.twitch.tv/dotnetdevsat) or YouTube (https://www.youtube.com/c/DotNetDevsAustria)
+- 18:15: Welcome and intro
+- 18:20: Talk begins
+- Around 19:30: Wrap-up
+
+💬 Bring your questions and join the conversation live!
+
+🎥 Missed the stream? Watch the recording afterward: https://go.dotnetdevs.at/recordings
+
+Organized with ❤️ by DotNetDevs.at (https://dotnetdevs.at/).
+
+🤝 DotNetDevs.at is proudly supported by:
+
+- RUBICON IT GmbH (https://www.rubicon.eu/rubicon/)
+- JetBrains (https://jetbrains.com)
